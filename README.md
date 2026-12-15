@@ -29,9 +29,9 @@ The app port is bound to this computer only. `compose.yaml` describes the same s
 
 ## Stage 3: first GitLab CI pipeline
 
-The `.gitlab-ci.yml` file defines one automated check. When GitLab runs the pipeline, a runner starts a temporary Python container and checks that `app.py` has valid Python syntax.
+The `.gitlab-ci.yml` file defines one automated check. A GitLab Runner runs the commands in this job; our practice runner uses the Python installation on this Windows computer to check that `app.py` has valid syntax.
 
-`stages` names the pipeline phases. `python_syntax` is the job name, `image` selects the tools available in its temporary environment, and `script` lists the commands the runner executes. This first pipeline checks syntax; it does not deploy anything.
+`stages` names the pipeline phases. `python_syntax` is the job name, and `script` lists the commands the runner executes. This first pipeline checks syntax; it does not deploy anything. A shell runner runs commands directly on its host, so it does not use a Docker `image` setting.
 
 ## Planned stages
 
