@@ -1,0 +1,9 @@
+stages:
+  - check
+
+python_syntax:
+  stage: check
+  image: python:3.14-slim
+  script:
+    - python --version
+    - python -m py_compile app.py

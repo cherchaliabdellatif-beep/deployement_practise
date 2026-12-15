@@ -27,6 +27,12 @@ Open <http://localhost:8001>. Check status and logs with `docker ps`, `docker in
 
 The app port is bound to this computer only. `compose.yaml` describes the same service so it can be managed with Docker Compose in the next exercise.
 
+## Stage 3: first GitLab CI pipeline
+
+The `.gitlab-ci.yml` file defines one automated check. When GitLab runs the pipeline, a runner starts a temporary Python container and checks that `app.py` has valid Python syntax.
+
+`stages` names the pipeline phases. `python_syntax` is the job name, `image` selects the tools available in its temporary environment, and `script` lists the commands the runner executes. This first pipeline checks syntax; it does not deploy anything.
+
 ## Planned stages
 
 1. Run and understand the app locally.
