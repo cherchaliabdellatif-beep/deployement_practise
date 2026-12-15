@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    image: devops-practice:local
+    container_name: devops-practice
+    ports:
+      - "127.0.0.1:8001:8000"
