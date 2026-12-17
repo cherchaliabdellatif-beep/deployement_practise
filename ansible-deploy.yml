@@ -1,0 +1,15 @@
+---
+- name: Deploy the calculator locally
+  hosts: localhost
+  connection: local
+  become: true
+  tasks:
+    - name: Ensure the calculator container is running
+      community.docker.docker_container:
+        name: ansible-calculator
+        image: devops-practice:local
+        state: started
+        restart_policy: unless-stopped
+        published_ports:
+          - "127.0.0.1:8002:8000"
+        pull: never
