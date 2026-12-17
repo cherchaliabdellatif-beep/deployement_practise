@@ -2,6 +2,7 @@ FROM python:3.14-slim
 
 WORKDIR /app
 
+ENV PYTHONUNBUFFERED=1
 COPY app.py ./app.py
 
 RUN useradd --system --no-create-home appuser
