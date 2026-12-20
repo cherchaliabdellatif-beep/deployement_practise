@@ -6,7 +6,7 @@
     - name: Ensure the calculator container is running
       community.docker.docker_container:
         name: ansible-calculator
-        image: ghcr.io/cherchaliabdellatif-beep/deployement_practise:5fbc4276869574a24a37cfbe6b0b14c866478644
+        image: ghcr.io/cherchaliabdellatif-beep/deployement_practise:743fb6b1fd9f3e4fc4a74d237f50da069e57f5d4
         state: started
         restart_policy: unless-stopped
         published_ports:
