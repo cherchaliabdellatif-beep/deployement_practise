@@ -75,7 +75,7 @@ PAGE = b"""<!doctype html>
   <body>
     <main>
       <h1>Little Calculator</h1>
-      <p>Release 2: fast, simple addition practice.</p>
+      <p>Try two numbers and see their sum.</p>
       <form id="calculator">
         <div class="equation">
           <input id="first" type="number" step="any" value="1" aria-label="First number">
